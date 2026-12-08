@@ -18,9 +18,12 @@ Full text for AI assistants: https://mcp.onekash.org/llms-full.txt
 - [Security policy](https://github.com/icloud-calendar-mcp/icloud-calendar-mcp/blob/main/SECURITY.md)
 - [Source code](https://github.com/icloud-calendar-mcp/icloud-calendar-mcp)
 
-## Other OneKash Labs apps
+## Other OneKash Labs projects
 
 - [KashCal](https://kashcal.onekash.org): all your calendars in one private Android app.
 - [KashPass](https://kashpass.onekash.org): your KeePass vault on Android, with no internet permission.
 - [KashCake](https://kashcake.onekash.org): birthday and anniversary reminders from your contacts on Android.
-- [OneKash Labs](https://onekash.org): the lab behind these apps.
+- [Kashmos](https://kashmos.com): Kash settles small decisions by reading the real night sky; free sky data under CC BY.
+- [Kash Sightings](https://kash.onekash.org): every Kash drawing, numbered, dated, and placed in the sky of its day.
+- [devloop](https://devloop.onekash.org): a test-driven development loop for Claude Code and Codex.
+- [OneKash Labs](https://onekash.org): the lab behind these projects.
