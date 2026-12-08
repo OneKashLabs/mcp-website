@@ -152,7 +152,7 @@ function Tools(): ReactNode {
                     <code>{t.name}</code>
                   </td>
                   <td>{t.does}</td>
-                  <td>{t.changes}</td>
+                  <td data-label="Changes your calendar: ">{t.changes}</td>
                 </tr>
               ))}
             </tbody>
